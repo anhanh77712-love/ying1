@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+
+:root{
+    --color-one: #EFEFEF;
+    --color-two: #565656;
+    --color-three : #879BB1;
+    --color-four : #232323;
+    --color-five: #FF8484;
+    --color-six: #1B2026;
+
+
+    --font: "DM Sans",serif;
+}
+
+.body{
+    font-family: var(--font);
+    color: var(--color-text);
+}
+
+*{
+    box-sizing: border-box;
+}
+
+a {
+   text-decoration: none;
+}
+
